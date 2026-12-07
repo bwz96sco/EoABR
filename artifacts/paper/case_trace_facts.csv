@@ -1,0 +1,40 @@
+fact,scheme,value,unit,derivation
+mean_qoe,RobustMPC,44.5696,QoE,mean of qoe over the 100 traces
+mean_utility,RobustMPC,76.5555,QoE,mean of utility over the 100 traces
+mean_rebuffer_penalty,RobustMPC,19.3264,QoE,mean of rebuffer_penalty over the 100 traces
+mean_smoothness_penalty,RobustMPC,12.6595,QoE,mean of smoothness_penalty over the 100 traces
+mean_switches,RobustMPC,10.8600,switches,mean of switches over the 100 traces
+traces_with_rebuffering,RobustMPC,52,traces,count of traces with rebuffer_seconds above 0
+mean_qoe,"EoABR, Grok 4.3",52.2088,QoE,mean of qoe over the 100 traces
+mean_utility,"EoABR, Grok 4.3",77.0430,QoE,mean of utility over the 100 traces
+mean_rebuffer_penalty,"EoABR, Grok 4.3",16.6992,QoE,mean of rebuffer_penalty over the 100 traces
+mean_smoothness_penalty,"EoABR, Grok 4.3",8.1350,QoE,mean of smoothness_penalty over the 100 traces
+mean_switches,"EoABR, Grok 4.3",9.5900,switches,mean of switches over the 100 traces
+traces_with_rebuffering,"EoABR, Grok 4.3",36,traces,count of traces with rebuffer_seconds above 0
+traces_above_robustmpc,"EoABR, Grok 4.3",70,traces,count of traces with qoe above RobustMPC's
+traces_equal_robustmpc,"EoABR, Grok 4.3",3,traces,count of traces with qoe equal to RobustMPC's
+traces_below_robustmpc,"EoABR, Grok 4.3",27,traces,count of traces with qoe below RobustMPC's
+case_trace,,trace2rH1xT3Y9mVUnf1XsvfDlhj1TvHgKvguo4GgFZwJSwA=_0,trace,the 50th of the 100 traces ranked by qoe minus RobustMPC's
+case_trace_margin,"EoABR, Grok 4.3",4.5500,QoE,qoe minus RobustMPC's on the case trace
+case_trace_qoe,RobustMPC,105.9000,QoE,qoe on the case trace
+case_trace_utility,RobustMPC,123.8500,QoE,utility on the case trace
+case_trace_rebuffer_penalty,RobustMPC,0.0000,QoE,rebuffer_penalty on the case trace
+case_trace_smoothness_penalty,RobustMPC,17.9500,QoE,smoothness_penalty on the case trace
+case_trace_switches,RobustMPC,13,switches,switches on the case trace
+case_trace_buffer_range,RobustMPC,6.3664;21.4774,s,smallest and largest buffer_seconds over chunks 2-48 on the case trace
+case_trace_qoe,"EoABR, Grok 4.3",110.4500,QoE,qoe on the case trace
+case_trace_utility,"EoABR, Grok 4.3",118.0000,QoE,utility on the case trace
+case_trace_rebuffer_penalty,"EoABR, Grok 4.3",0.0000,QoE,rebuffer_penalty on the case trace
+case_trace_smoothness_penalty,"EoABR, Grok 4.3",7.5500,QoE,smoothness_penalty on the case trace
+case_trace_switches,"EoABR, Grok 4.3",8,switches,switches on the case trace
+case_trace_buffer_range,"EoABR, Grok 4.3",7.0474;24.5584,s,smallest and largest buffer_seconds over chunks 2-48 on the case trace
+case_trace_decisions,"EoABR, Grok 4.3",47,decisions,bitrate decisions for chunks 2-48 on the case trace
+case_trace_decisions_below_top_bitrate,"EoABR, Grok 4.3",45,decisions,decisions below 4.3 Mbps
+case_trace_stall_and_lookahead_terms_alone_outweigh_utility_gain,"EoABR, Grok 4.3",39,decisions,"decisions below 4.3 Mbps where 4.3 Mbps's stall and lookahead-deficit terms (Listing 2, lines 31-38) exceed its utility gain over the chosen bitrate"
+case_trace_outweighed_only_with_switching_term,"EoABR, Grok 4.3",6,decisions,decisions below 4.3 Mbps where those terms exceed the gain only with the switching term (line 40)
+case_trace_top_bitrate_chunks,"EoABR, Grok 4.3",47;48,chunks,chunks at 4.3 Mbps
+case_trace_lookahead_rows_at_top_bitrate_chunks,"EoABR, Grok 4.3",2;1,rows,lookahead rows H at those chunks
+case_trace_predicted_mbps_range,"EoABR, Grok 4.3",2.4341;3.233,Mbps,smallest and largest harmonic-mean throughput prediction (lines 18-24)
+case_trace_mean_mbps,,2.8741,Mbps,time-weighted mean throughput of the trace
+case_trace_share_below_top_bitrate,,0.9398,share,share of the trace's time with throughput below 4.3 Mbps
+case_trace_chunks_buffer_larger,"EoABR, Grok 4.3",38,chunks,chunks 2-48 after which the buffer is larger than RobustMPC's

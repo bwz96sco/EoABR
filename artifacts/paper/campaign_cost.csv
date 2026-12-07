@@ -1,0 +1,5 @@
+run_id,model,regime,llm_calls,tokens,cost_usd,eval_errors,eval_timeouts,invalid_offspring,note
+20260513-openrouter-grok43-3g-mixed-pop25-r2,x-ai/grok-4.3,ABRBench-3G,1125,2920749,4.949064,58,12,70,
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,x-ai/grok-4.3,ABRBench-4G+,1125,3055395,4.747024,13,0,13,
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,deepseek/deepseek-v4.1-flash-1017,ABRBench-3G,1125,21260448,20.651294,40,160,200,
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,deepseek/deepseek-v4.1-flash-1017,ABRBench-4G+,1250,23710323,22.805861,48,38,86,"Ran ten update rounds (1250 calls) without the seed cache; the formal row is generation 9 (nine rounds, 1125 calls), evaluated in 20261104-openrouter-deepseek-v41flash1017-4gplus-gen9-eval. Reliability counts are as run."

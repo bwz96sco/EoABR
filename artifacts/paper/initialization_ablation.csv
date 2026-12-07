@@ -1,0 +1,7 @@
+family,initialization,model_id,pop_size,run_id,FCC-16,FCC-18,Oboe,Puffer-21,Puffer-22,paper_3g_test_avg,delta_vs_mixed_pop25,HSR_ood,six_set_local_avg,api_error_markers,timeout_markers,traceback_markers
+Mixed reference,mixed_all_builtin_seeds,x-ai/grok-4.3,25,20260513-openrouter-grok43-3g-mixed-pop25-r2,39.7428,144.0802,98.4300,52.2088,45.6792,76.0282,,147.7162,87.9762,82,3,0
+BB,bb_single_family,x-ai/grok-4.3,25,20260515-openrouter-grok43-bb-pop25-3g-r3,40.3345,137.8638,98.3595,55.2797,47.8207,75.9316,-0.0966,135.2160,85.8124,23,0,0
+BOLA,bola_single_family,x-ai/grok-4.3,25,20260516-openrouter-grok43-bola-pop25-3g-r1,39.7059,145.8513,98.5183,50.9607,47.3152,76.4703,0.4421,136.4317,86.4638,5,0,0
+QUETRA,quetra_single_family,x-ai/grok-4.3,25,20260515-openrouter-grok43-quetra-pop25-3g-r1,39.5971,137.3195,97.9754,54.0969,46.2628,75.0503,-0.9779,141.1645,86.0694,0,0,0
+RobustMPC,robust_mpc_single_family,x-ai/grok-4.3,25,20260517-openrouter-grok43-robust-mpc-pop25-3g-r5,40.1443,138.5001,99.5862,51.6207,43.5774,74.6857,-1.3425,140.0643,85.5822,2,0,0
+RateBased,rate_based_single_family,x-ai/grok-4.3,25,20260517-openrouter-grok43-rate-based-pop25-3g-r1,39.3311,145.6676,98.7033,52.1025,46.7217,76.5052,0.4770,137.6183,86.6907,4,0,0

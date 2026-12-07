@@ -1,0 +1,7 @@
+dataset,split,traces,qoe
+FCC-16,test,69,36.7706
+FCC-18,test,100,146.3509
+Oboe,test,100,96.5919
+Puffer-21,test,100,42.4346
+Puffer-22,test,100,42.5683
+HSR,ood,34,137.2990

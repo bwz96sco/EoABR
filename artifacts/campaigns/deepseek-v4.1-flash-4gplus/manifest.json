@@ -1,0 +1,35 @@
+{
+  "run_id": "20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1",
+  "evaluation_id": "20261104-openrouter-deepseek-v41flash1017-4gplus-gen9-eval",
+  "network_regime": "ABRBench-4G+",
+  "model_id": "deepseek/deepseek-v4.1-flash-1017",
+  "provider_routing_policy": {
+    "allow_fallbacks": true,
+    "quantizations": [
+      "fp8",
+      "fp16",
+      "bf16",
+      "fp32",
+      "unknown"
+    ],
+    "require_parameters": false,
+    "sort": "throughput"
+  },
+  "provider_counts_as_run": {
+    "Together": 1250
+  },
+  "served_model_counts_as_run": {
+    "deepseek/deepseek-v4.1-flash-20261017": 1250
+  },
+  "population_size": 25,
+  "seed_selection": "all built-in seeds expanded to mixed pop25",
+  "seed": null,
+  "evaluation_timeout_seconds": 120,
+  "reported_round": 9,
+  "reported_candidate_budget": 1125,
+  "candidate_slots_as_run": 1250,
+  "selected_generation_file_index": 9,
+  "selected_training_fitness": 982.11378,
+  "policy": "policy.py",
+  "results": "results.csv"
+}

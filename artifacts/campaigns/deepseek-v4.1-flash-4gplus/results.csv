@@ -1,0 +1,6 @@
+dataset,split,traces,qoe
+Lumos4G,test,53,1372.4324
+Lumos5G,test,37,1795.9730
+SolisWi-Fi,test,24,626.5011
+Ghent,ood,40,1107.5671
+Lab,ood,61,1573.5024

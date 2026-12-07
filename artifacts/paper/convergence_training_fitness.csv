@@ -1,0 +1,37 @@
+run_id,model,regime,update_round,llm_calls,generation,population_size,best_training_fitness,mean_training_fitness,source_population
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,1,125,2,25,52.08412,31.62986,artifacts/campaigns/grok-4.3-3g/populations/round-01.json
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,2,250,3,25,52.59297,47.37301,artifacts/campaigns/grok-4.3-3g/populations/round-02.json
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,3,375,4,25,53.33944,51.11464,artifacts/campaigns/grok-4.3-3g/populations/round-03.json
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,4,500,5,25,53.33944,51.52679,artifacts/campaigns/grok-4.3-3g/populations/round-04.json
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,5,625,6,25,53.33944,51.79961,artifacts/campaigns/grok-4.3-3g/populations/round-05.json
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,6,750,7,25,53.33944,52.03571,artifacts/campaigns/grok-4.3-3g/populations/round-06.json
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,7,875,8,25,55.28024,52.39522,artifacts/campaigns/grok-4.3-3g/populations/round-07.json
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,8,1000,9,25,55.28024,52.65892,artifacts/campaigns/grok-4.3-3g/populations/round-08.json
+20260513-openrouter-grok43-3g-mixed-pop25-r2,Grok 4.3,ABRBench-3G,9,1125,10,25,55.28024,52.86181,artifacts/campaigns/grok-4.3-3g/populations/round-09.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,1,125,2,25,956.90295,921.69157,artifacts/campaigns/grok-4.3-4gplus/populations/round-01.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,2,250,3,25,956.90295,945.25203,artifacts/campaigns/grok-4.3-4gplus/populations/round-02.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,3,375,4,25,963.43193,950.88265,artifacts/campaigns/grok-4.3-4gplus/populations/round-03.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,4,500,5,25,967.07854,957.61080,artifacts/campaigns/grok-4.3-4gplus/populations/round-04.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,5,625,6,25,967.07854,962.69312,artifacts/campaigns/grok-4.3-4gplus/populations/round-05.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,6,750,7,25,967.07854,964.17562,artifacts/campaigns/grok-4.3-4gplus/populations/round-06.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,7,875,8,25,967.33683,964.91804,artifacts/campaigns/grok-4.3-4gplus/populations/round-07.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,8,1000,9,25,967.70595,965.41419,artifacts/campaigns/grok-4.3-4gplus/populations/round-08.json
+20261103-openrouter-grok43-4gplus-mixed-pop25-r2,Grok 4.3,ABRBench-4G+,9,1125,10,25,967.70595,965.72861,artifacts/campaigns/grok-4.3-4gplus/populations/round-09.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,1,125,2,25,55.13427,48.68857,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-01.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,2,250,3,25,55.59204,53.22611,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-02.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,3,375,4,25,56.50535,54.34681,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-03.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,4,500,5,25,56.50535,55.23041,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-04.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,5,625,6,25,56.50535,55.67302,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-05.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,6,750,7,25,56.57671,56.01249,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-06.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,7,875,8,25,56.77827,56.23390,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-07.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,8,1000,9,25,56.77827,56.26891,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-08.json
+20261102-openrouter-deepseek-v41flash1017-3g-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-3G,9,1125,10,25,56.77827,56.32894,artifacts/campaigns/deepseek-v4.1-flash-3g/populations/round-09.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,1,125,1,25,972.06525,953.43132,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-01.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,2,250,2,25,976.31872,967.64836,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-02.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,3,375,3,25,978.38704,973.16903,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-03.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,4,500,4,25,980.27213,975.92815,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-04.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,5,625,5,25,980.53516,977.38409,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-05.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,6,750,6,25,981.37859,978.12722,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-06.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,7,875,7,25,982.11378,979.00238,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-07.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,8,1000,8,25,982.11378,979.47337,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-08.json
+20261102-openrouter-deepseek-v41flash1017-4gplus-mixed-pop25-r1,DeepSeek V4.1 Flash,ABRBench-4G+,9,1125,9,25,982.11378,979.94458,artifacts/campaigns/deepseek-v4.1-flash-4gplus/populations/round-09.json

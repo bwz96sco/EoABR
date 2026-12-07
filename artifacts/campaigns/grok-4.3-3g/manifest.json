@@ -1,0 +1,27 @@
+{
+  "run_id": "20260513-openrouter-grok43-3g-mixed-pop25-r2",
+  "evaluation_id": "20260513-openrouter-grok43-3g-mixed-pop25-r2",
+  "network_regime": "ABRBench-3G",
+  "model_id": "x-ai/grok-4.3",
+  "provider_routing_policy": {
+    "allow_fallbacks": false,
+    "require_parameters": true
+  },
+  "provider_counts_as_run": {
+    "xAI": 1125
+  },
+  "served_model_counts_as_run": {
+    "x-ai/grok-4.3-20260430": 1125
+  },
+  "population_size": 25,
+  "seed_selection": "all built-in seeds expanded to mixed pop25",
+  "seed": null,
+  "evaluation_timeout_seconds": 120,
+  "reported_round": 9,
+  "reported_candidate_budget": 1125,
+  "candidate_slots_as_run": 1125,
+  "selected_generation_file_index": 10,
+  "selected_training_fitness": 55.28024,
+  "policy": "policy.py",
+  "results": "results.csv"
+}
